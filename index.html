@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1B7566">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<title>Painel</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+<header class="topo">
+  <div class="topo-linha">
+    <div><h1 id="tituloAba">Painel</h1><p id="subAba" class="sub"></p></div>
+    <button id="btnConfig" class="icone-btn" aria-label="Conexão e configurações">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+    </button>
+  </div>
+  <input id="busca" type="search" placeholder="Buscar em todas as colunas" aria-label="Buscar" enterkeyhint="search" autocomplete="off">
+  <div id="tabelas" class="tabs" role="tablist" aria-label="Tabelas da aba"></div>
+  <div id="chips" class="chips" aria-label="Filtros rápidos"></div>
+  <div id="faixa" class="faixa" role="status" aria-live="polite" hidden></div>
+</header>
+<div id="ptr" class="ptr" aria-hidden="true">↓</div>
+<main id="principal" class="principal"><div id="conteudo" class="lista"></div></main>
+<button id="btnNovo" class="fab" aria-label="Novo registro" disabled>
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+</button>
+<nav id="listaAbas" class="abas" aria-label="Abas da planilha"></nav>
+<dialog id="dlgForm" class="sheet" aria-label="Formulário"></dialog>
+<dialog id="dlgConfig" class="sheet" aria-label="Conexão"></dialog>
+<div id="bloqueio" class="bloqueio" hidden><p>Painel bloqueado</p><button id="btnDesbloquear" class="btn btn-primario">Desbloquear</button></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="js/config.js"></script>
+<script src="js/cache.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/api.js"></script>
+<script src="js/state.js"></script>
+<script src="js/bloqueio.js"></script>
+<script src="js/cartoes.js"></script>
+<script src="js/formulario.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
